@@ -1,0 +1,12 @@
+*.class
+demo_input.txt
+*.log
+*.tmp
+.DS_Store
+/.idea/
+/.vscode/
+*.iml
+out/
+bin/
+target/
+*.jar
